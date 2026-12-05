@@ -50,6 +50,7 @@ Type declarations are pinned to `lumiverse-spindle-types@0.6.31`, matching the u
 - Entries without a lorebook reference (`bookId` missing from the host event) cannot be expanded.
 - Activation-type hydration and content fetching share one request per lorebook; hosts without `ctx.worldBooks.entries()` simply show the pre-1.2 list without expansion.
 - The Atelier sends a fixed low temperature (0.3) through the connection you pick in the setup screen for stable YAML output; a failed batch stops the run and keeps its checkpoint for a clean resume.
+- 1.4.7: `lumiverse-spindle-types` bumped 0.6.31 → 0.6.84 (matches the staging host); no API changes needed, `dist/` rebuilt.
 - 1.4.6: an open entry's actions (Open full content, Copy, collapse) are now at the TOP and stay pinned while you scroll its text; the full-content reader has ← List, Previous/Next (walks the list's own order, across lorebooks, with a counter) and keeps Raw/Rendered between entries; closing the reader by any route (← List or the host's X) returns to the list at the entry you ended on, with the panel reopened.
 - 1.4.5: the narrow-screen sheet now docks under the top bar (height capped above the keyboard) instead of the bottom; "Open Lorebook" replaced by "Open full content" — a full-size reader with rendered markdown and a Raw view with macro highlighting. `bun check-macros.ts` runs the macro splitter check.
 - 1.4.4: per-entry Copy action; bottom sheet on narrow screens (superseded in 1.4.5).
