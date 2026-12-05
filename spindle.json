@@ -1,0 +1,14 @@
+{
+  "version": "1.4.6",
+  "name": "World Info Visualizer",
+  "identifier": "world_info_visualizer",
+  "author": "Tantoofaaz777",
+  "github": "https://github.com/sandwitchers/Lumiverse-WorldInfo-Visualizer",
+  "homepage": "https://github.com/sandwitchers/Lumiverse-WorldInfo-Visualizer",
+  "description": "See the latest generation's active World Info entries, grouped by lorebook, and click any entry to read its content inline — plus Lumi's Keyword Atelier for EN→ID keyword translation, from the chat top bar.",
+  "dev_mode": false,
+  "permissions": ["ui_panels", "generation", "world_books"],
+  "entry_frontend": "dist/frontend.js",
+  "entry_backend": "dist/backend.js",
+  "minimum_lumiverse_version": "1.2.0"
+}

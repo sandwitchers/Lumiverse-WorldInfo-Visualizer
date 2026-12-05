@@ -1,0 +1,14 @@
+{
+  "name": "world-info-visualizer",
+  "version": "1.4.6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/backend.ts --outfile dist/backend.js --target bun --minify && bun build src/frontend.ts --outfile dist/frontend.js --target browser --format esm --minify",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "lumiverse-spindle-types": "0.6.31",
+    "typescript": "7.0.2"
+  }
+}
